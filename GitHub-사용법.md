@@ -1,6 +1,25 @@
-**Clone or download** 버튼 클릭
+# GitHub
+https://github.com/jun097kim/mojjak
 
+## 원격 저장소 URL 복사
 ![](https://t42baa-dm2306.files.1drv.com/y4mGaGSpQNThKz9Fg0-f8rXCOvx8BPXLgB7X76G493nnFGm-QkKv_F3MH8r7454LEQKO9vfeDjxtB_sIP088NH6U7vtR7PJg73WaiCdUaTI8TkhxPW9x9KJE711KnxHytCCu7lmM4Eyk-MoGR5E0t_J6lhN2llrCVox02jGudizVeQIIZY12SzE-hSUh0NBIf_3T0sz5RtP-c4b8Eqo68VDOw?width=354&height=193&cropmode=none)
 
-![]()
-![]()
+# 안드로이드 스튜디오
+![](https://tbjfuw-dm2306.files.1drv.com/y4m471px31GxeUq-epk6lK35MYzsx74xTytrWr6CqHyQJ6fEWMcQSKjD6p6C5IJwi2lWFn8X4h14o1-37456AXisUudmF55TAKjQv8M6J3aH2ue4gblY_wo82016bWKoQdkUPjGucvMG51shhnDYJKnuX0l9aytHJekxQuEddslolgF1AlfGXS6behf8DewmMUWk3lUxzstRF00xBdIucs9-g?width=662&height=458&cropmode=none)
+
+![](https://tbj7pa-dm2306.files.1drv.com/y4mS_MipPNvlp7Sr9vDgMoNciy8I8hnMTi3HWnRCVRkw6pC2tFbOJKhiTO6a8pZ_zg_BZ1nniaOacvvnxktb_BngA86GCp71VJd3OMqUld7dGaU2zBc7BrqjD7Vqj8zFR85DHXbPzYot_p-mEk-GgvoROms4LmzgwKmMrpps36rG7OHZAXWIkQsXb6Da1efy0UustsOkw5m4KXnOIs5E_iieA?width=465&height=228&cropmode=none)
+
+![](https://tbiwgq-dm2306.files.1drv.com/y4m4pUT-wJpwWfVZe2vYKunNiLAno4ib5wM-p1C3UmSh8SUgmldavcY7zgXToF915_Kj_evSP8EzswgeieBzi4ra6ETv4yE7Ui3QbUVeUiz-Vs3CZgRs89FOKdzDRMknKWWVS1ly6YB_70_7KvqVFlYZkUm1SqApnmHmH7mLEeH3QpORB8Y9O5di_qBV8iBHhFEEUPDFqh8bD5TAzO9w0Hv-A?width=445&height=148&cropmode=none)
+
+## Branch 추가
+![](https://tbhgma-dm2306.files.1drv.com/y4m6b6Ni07bJVGNYrh2oyOcqsOKt9BATUlfglWEt3DANharQIJ21kt8Af64IhTK4CywwAZNSS_SgIYQAsMZ5UqBe258oBe8mAGjEDQKHmILatG_oGQB_CEBCJTtzTJ2AwzVY58xcqW5kztfvPuWNPyCYF06P3j1sBECIDvEQDBtJLcn5w0UnL-vebgAwh0DR0DcDKvk9yY2x94qBrc4miqkEQ?width=198&height=145&cropmode=none)
+![](https://tbip0g-dm2306.files.1drv.com/y4mL2l79QcwxOPyS0FV2KziQA9tye8YYeeoh8dU5Fg-fxiXxOryLcvWr0EvmG2NP0qG5LEZEIGZW5u87ZSkYqmTkq-OQry_ARSEm7Y9eKvU3bi6x40B_LeJZ35xp-6sVeMBsL4bwwcDoalREPldlYHoUTTlEy6OL0xsW-uYFFhwLXKCjGQh8CbncHhEwEQ-4WqZkkE65lmPZXQsg033jROcZQ?width=417&height=144&cropmode=none)
+
+## 파일 추가 후
+![](https://tbgqrw-dm2306.files.1drv.com/y4mf6mnpoI_xDvd9pJTdWzGj8P-sGHa2wV1NrXoQGB5R0kakQrO_nk6pXWbMADcYfM_ykSCgaMuAfoXtUq25JmoIbf0a6R7lokIw_dhVuDP-eLIV1vM5azJjjQAn_9dqQNZYe0epXt7dY5Pv3GmniQta_HlmpQJh8R7dlr8iMKNxLgegz0n49_w6KWHpnE1ActZCCuAQaHfE4JNpMoiIqv2dA?width=540&height=572&cropmode=none)
+
+## 코드 작성 후
+![](https://tbhz6q-dm2306.files.1drv.com/y4m4xOntlRZ-1mailupGUE1bguPSYZCLD3G-g_1k9sLCMFNbz1nOWYjKskb6S5iJ6e3N_RE7LAlCmbx5oHH1zYo67JCWNHDQb-PStR34OAwlGdMXAMl63n92I5l7PZCGiYJw9eJjSgXJStReGE7lQ0gFL9bf3dLlgivskgNWFwy5z7Hr85so2Y1jitHNA-Dxi3rFNmIu4RF3xAwlrRQa0USmA?width=740&height=240&cropmode=none)
+![](https://tbj0xq-dm2306.files.1drv.com/y4mUz4Ta8KowhX6KpgqTHwDd6MCrk6CPvvwLpQFwW3diUtip0DYbitc_0unXGEY04Rmr01nmmHMpG1HcHE0L-hL0lB7R1vFP54l97657WVubsLASspTW0gt-39MvJfpKEqiRv-LzblksAk9AuAWbu7IugsjhIrUNOHeS-NCF1j_uIuvcVV1aFrt_pKIYuK-cmwHpotFeSxrWZyyFnVHlny3FQ?width=790&height=686&cropmode=none
+![](https://t4167a-dm2306.files.1drv.com/y4mQ70t7OidY4IoJ_C7a_wp392vv6kbIHf-9ANRdJqlC1ddJmiEvgoLHnxWdL0p-74r8Pe5I-B4kKUQxrlA-2l33R7MQZzuYHfAFS9tX8Qu8nS3lLth87pczpGP3N2v9vJd8fLQGqn3OCw_R1ooJOjRXXvSY-HRCtC_3jpolZT7Y3vneSFTxdwshGGI2XRXG0j1-lhDA_xxPmc32hbD6bu08A?width=258&height=154&cropmode=none)
+![](https://t40vyq-dm2306.files.1drv.com/y4mhrLaemSCMklK98eGbQc7yD2pOIWhnMHir0m4plLQzc9S31jM7fkHsFkLWalCJjgFqK1sCHf0JUniMxMhNkrNQxoYUmFokL5tvdMbA3Xe8d91UhBQ8bm1wjG3Npa0xqZdB64Knpwa1UpLOdQUeimqHBWMrK6w4f3lxHcHESsdf6bWpi8VGKOtKiDqkpfkFpRpEW5de-zw9mC2a_4BQ11f0g?width=369&height=573&cropmode=none)
